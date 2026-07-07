@@ -8,3 +8,4 @@
 该项目尝试不同方法构建laplacian矩阵的谱聚类方法，AI帮助我理解和理清如何使用这个方法。
 ### AIPCA.ipynb
 该项目使用的是Deepnote，进行pca和kmeans聚类。
+该项目为合作项目。
